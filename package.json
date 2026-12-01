@@ -1,0 +1,21 @@
+{
+  "name": "secret-scanner",
+  "version": "1.0.0",
+  "description": "A tiny tool that finds leaked Api keys and passwords in your profile.",
+  "main": "index.js",
+  "scripts": { 
+    "test": "node --test"
+},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Suna1nacodes/secret-scanner.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Suna1nacodes/secret-scanner/issues"
+  },
+  "homepage": "https://github.com/Suna1nacodes/secret-scanner#readme"
+}
